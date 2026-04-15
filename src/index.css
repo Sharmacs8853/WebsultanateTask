@@ -20,6 +20,7 @@ body {
   border-radius: 8px;
   outline: none;
   cursor: pointer;
+  background-color: #2f3237;
 }
 
 .mines-range::-webkit-slider-thumb {
@@ -73,8 +74,15 @@ input[type=number] {
 }
 
 @keyframes scaleIn {
-  from { transform: scale(0.8); opacity: 0; }
-  to { transform: scale(1); opacity: 1; }
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
 }
 
 .scale-in-center {

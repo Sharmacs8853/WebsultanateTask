@@ -30,6 +30,7 @@ function App() {
       setShowWinPopup(false);
       setRevealedTiles([]);
       setCurrentWin(0);
+      setMinesCount(1);
       setBetAmount("")
     }, 4000);
   };
@@ -128,14 +129,17 @@ function App() {
                     <input
                       type="range"
                       className="mines-range"
-                      min="3"
+                      min="1"
                       max="24"
                       value={minesCount}
                       disabled={isGameActive}
                       onChange={(e) => setMinesCount(Number(e.target.value))}
                       style={{
-                        // This creates the purple "fill" effect on the left side
-                        background: `linear-gradient(to right, #7717ff 0%, #7717ff ${((minesCount - 1) / 23) * 100}%, #2f3237 ${((minesCount - 1) / 23) * 100}%, #2f3237 100%)`
+                        background: `linear-gradient(to right, 
+                        #7717ff 0%, 
+                        #7717ff ${((minesCount - 1) / 21) * 100}%, 
+                        #2f3237 ${((minesCount - 1) / 21) * 100}%, 
+                        #2f3237 100%)`
                       }}
                     />
                     <span className="text-[14px] font-bold text-[#b3bec1]">24</span>
